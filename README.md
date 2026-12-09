@@ -43,7 +43,7 @@ This program is intended as a prank/experimental graphics project.
 
 ## Screenshots
 
-<img src="http://163.176.41.69/assets/VirtualBox_Windows%20XP_01_10_2026_11_16_18.png" width="600">
-<img src="http://163.176.41.69/assets/VirtualBox_Windows%20XP_01_10_2026_11_16_24.png" width="600">
-<img src="http://163.176.41.69/assets/VirtualBox_Windows%20XP_01_10_2026_11_16_49.png" width="600">
-<img src="http://163.176.41.69/assets/VirtualBox_Windows%20XP_01_10_2026_11_17_10.png" width="600">
+<img src="https://gabriel7218.duckdns.org/assets/VirtualBox_Windows%20XP_01_10_2026_11_16_18.png" width="600">
+<img src="https://gabriel7218.duckdns.org/assets/VirtualBox_Windows%20XP_01_10_2026_11_16_24.png" width="600">
+<img src="https://gabriel7218.duckdns.org/assets/VirtualBox_Windows%20XP_01_10_2026_11_16_49.png" width="600">
+<img src="https://gabriel7218.duckdns.org/assets/VirtualBox_Windows%20XP_01_10_2026_11_17_10.png" width="600">
