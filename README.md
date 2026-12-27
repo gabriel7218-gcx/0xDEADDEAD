@@ -20,7 +20,7 @@ Requires a Windows-compatible MinGW-w64 toolchain.
 Example:
 
 ```bash
-i686-w64-mingw32-g++ main.cpp state.cpp monitor.cpp audio.cpp messagebox.cpp effects.cpp confirm.cpp crash.cpp -o 0xDEADDEAD.exe -lgdi32 -luser32 -lwinmm -mwindows
+i686-w64-mingw32-g++ main.cpp state.cpp monitor.cpp audio.cpp messagebox.cpp effects.cpp confirm.cpp crash.cpp -o 0xDEADDEAD.exe -lgdi32 -luser32 -lwinmm -mwindows -static
 ```
 
 ## Compatibility
